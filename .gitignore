@@ -46,3 +46,4 @@ test-timings.json
 # Cache
 *.tsbuildinfo
 .swc/
+config.bat
